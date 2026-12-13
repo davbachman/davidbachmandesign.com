@@ -1,11 +1,5 @@
-# David Bachman
+# David Bachman Design
 
-[Open the app](https://davidbachmandesign.com/)
+The combined website is [profbachman.net](https://profbachman.net/). Make content changes in [the main repository](https://github.com/davbachman/profbachman.net).
 
-Created by David Bachman with GPT 5.4. To learn more about David see https://pzacad.pitzer.edu/~dbachman/, and subscribe to his AI podcast *Entropy Bonus* at https://profbachman.substack.com/.
-
-## Brief description
-This repository contains David Bachman's public website, bringing together his work in mathematics, AI literacy, writing, mathematical art, and interactive tools.
-
-## Instructions for use
-Use the homepage navigation to move between AI and speaking, writing, art, apps, biographical information, and contact details.
+This GitHub Pages repository keeps old URLs working. Each HTML page forwards to the corresponding destination, retaining query strings and fragment links. Original assets remain available for direct links to images, videos and the speaker PDF. Preserve the CNAME for davidbachmandesign.com.

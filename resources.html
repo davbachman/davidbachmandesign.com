@@ -1,89 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Selected Resources - David Bachman</title>
-    <meta
-      name="description"
-      content="Selected links to David Bachman's academic page, writing, art, and apps."
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="style.css?v=20260323" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav">
-        <a href="index.html" class="nav-brand">
-          <div class="nav-logo" aria-hidden="true"></div>
-          <div class="nav-title">David Bachman</div>
-        </a>
-        <button class="nav-menu-toggle" id="navToggle">Menu</button>
-        <nav class="nav-links" id="navLinks">
-          <a href="index.html" class="nav-link">Home</a>
-          <a href="ai-speaking.html" class="nav-link">AI & Speaking</a>
-          <a href="writing.html" class="nav-link">Writing</a>
-          <a href="art.html" class="nav-link">Art</a>
-          <a href="apps.html" class="nav-link">Apps</a>
-          <a href="about.html" class="nav-link">About</a>
-          <a href="contact.html" class="nav-link nav-link--primary">Contact</a>
-        </nav>
-      </div>
-    </header>
-
-    <main>
-      <section class="page-hero">
-        <div class="container">
-          <div class="hero-kicker">Selected Resources</div>
-          <h1 class="page-hero-title">Useful entry points</h1>
-          <p class="page-hero-subtitle">
-            A short list of the main places to find my academic work, writing, apps, and art.
-          </p>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container card-grid">
-          <article class="card">
-            <div class="card-label">Academic</div>
-            <h3 class="card-title">Pitzer page</h3>
-            <p class="card-body">Teaching, research, and CV material tied directly to my faculty role.</p>
-            <p><a href="https://pzacad.pitzer.edu/~dbachman/" target="_blank" rel="noreferrer">Open academic page</a></p>
-          </article>
-          <article class="card">
-            <div class="card-label">Writing</div>
-            <h3 class="card-title">Substack</h3>
-            <p class="card-body">Public writing on AI, higher education, work, and society.</p>
-            <p><a href="https://profbachman.substack.com" target="_blank" rel="noreferrer">Open Substack</a></p>
-          </article>
-          <article class="card">
-            <div class="card-label">Apps</div>
-            <h3 class="card-title">Interactive tools</h3>
-            <p class="card-body">Geometry, topology, and game-like explorations.</p>
-            <p><a href="apps.html">Browse apps</a></p>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div>© <span id="year"></span> David Bachman · profbachman.net</div>
-        <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </div>
-    </footer>
-
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-      const navToggle = document.getElementById("navToggle");
-      const navLinks = document.getElementById("navLinks");
-      if (navToggle && navLinks) {
-        navToggle.addEventListener("click", () => {
-          navToggle.classList.toggle("open");
-        });
-      }
-    </script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David Bachman · Page moved</title>
+  <link rel="canonical" href="https://profbachman.net/resources.html">
+  <script>
+    const target = new URL("https://profbachman.net/resources.html", location.href);
+    target.search = location.search;
+    if (location.hash) target.hash = location.hash;
+    location.replace(target.href);
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://profbachman.net/resources.html">
+  <style>body { background: #080910; color: #f8f6f2; font: 1.1rem/1.5 system-ui; margin: 10% } a { color: #f59e72 }</style>
+</head>
+<body>
+  <p>David Bachman’s website has moved. <a href="https://profbachman.net/resources.html">Continue to profbachman.net</a></p>
+</body>
 </html>
